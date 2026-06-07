@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Monitoring Kehadiran</string>
+    <string name="app_subtitle">Rekapitulasi dan Visualisasi Statistik</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="nim">NIM</string>
+    <string name="password">Password</string>
+    <string name="nama_lengkap">Nama Lengkap</string>
+    <string name="email">Email</string>
+    <string name="hadir">Hadir</string>
+    <string name="izin">Izin</string>
+    <string name="sakit">Sakit</string>
+    <string name="alfa">Alfa</string>
+    <string name="simpan_kehadiran">Simpan Kehadiran</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="rekap_kehadiran">Rekap Kehadiran</string>
+    <string name="statistik">Statistik</string>
+    <string name="profil">Profil</string>
+    <string name="tidak_hadir">Tidak Hadir</string>
+    <string name="nol_orang">0 Orang</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.monitoringkehadiran.fragments.DashboardFragment"
+        android:label="Dashboard" />
+
+    <fragment
+        android:id="@+id/rekapFragment"
+        android:name="com.monitoringkehadiran.fragments.RekapFragment"
+        android:label="Rekap Kehadiran" />
+
+    <fragment
+        android:id="@+id/statistikFragment"
+        android:name="com.monitoringkehadiran.fragments.StatistikFragment"
+        android:label="Statistik" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.monitoringkehadiran.fragments.ProfileFragment"
+        android:label="Profil" />
+
+    <fragment
+        android:id="@+id/inputFragment"
+        android:name="com.monitoringkehadiran.fragments.InputFragment"
+        android:label="Input Kehadiran" />
+
+</navigation>
